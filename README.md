@@ -1,4 +1,4 @@
-# jira-traceability-manager
+# jira-trace-mapper
 
 Panoramic Jira traceability dashboard: a snapshot pipeline plus a self-contained single-file app (5 tabs: Árbol, Grafo, Matriz, Alertas, Métricas) — no need to browse Jira link-by-link.
 
